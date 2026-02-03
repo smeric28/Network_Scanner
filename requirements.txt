@@ -1,0 +1,20 @@
+# Core dependencies for ICS Network Discovery Tool
+scapy>=2.4.5
+pysnmp>=4.4.12
+
+# Modbus support - try newer version first, fallback to older if needed
+# Install with: pip install pymodbus>=3.0.0 || pip install pymodbus>=2.5.3
+pymodbus>=2.5.3
+
+# Optional dependencies for enhanced functionality
+ping3>=4.0.4
+requests>=2.25.1
+
+# Development and testing
+pytest>=6.0.0
+pytest-cov>=2.10.0
+
+# Additional networking utilities
+# Note: netifaces requires build tools on Windows, install manually if needed
+# netifaces>=0.11.0  # Optional - for network interface detection
+psutil>=5.8.0
